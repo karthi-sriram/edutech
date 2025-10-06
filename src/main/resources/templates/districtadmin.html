@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="/css/admin.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar py-3 navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container-fluid">
+
+        <div class="d-flex align-items-center">
+            <img src="logo3.png" alt="Logo" style="height: 30px;" class="me-2">
+            <a class="navbar-brand mb-0 h1" href="#">Edusphere</a>
+        </div>
+
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link active " href="#"><i class="fas fa-tachometer-alt me-2"></i>Dashboard</a>
+                </li>
+
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#"><i class="fas fa-chart-line me-2"></i>Reports</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#"><i class="fas fa-bell me-2"></i>Notifications</a>
+                </li>
+
+            </ul>
+            <form class="d-flex mx-auto ms-n4" style="margin-left: -50px;" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                <button class="btn-outline-dark" type="submit">Search</button>
+            </form>
+
+            <!-- User icon in round circle -->
+            <div class="ms-1">
+                <a href="#"
+                   class="d-flex align-items-center justify-content-center rounded-circle bg-white text-primary"
+                   style="width: 40px; height: 40px;">
+                    <i class="fas fa-user"></i>
+                </a>
+            </div>
+
+
+        </div>
+    </div>
+</nav>
+
+<!-- Sidebar -->
+<div class="parent">
+    <div class="sidebar d-flex flex-column align-items-center vh-100 pt-4">
+        <a href="#"><i class="fas fa-tachometer-alt me-2"></i></a>
+        <a href="#"><i class="fas fa-tachometer-alt me-2"></i></a>
+
+        <a href="#"><i class="fas fa-users"></i></a>
+        <a href="#"><i class="fas fa-chart-line"></i></a>
+        <a href="#"><i class="fas fa-bell me-2"></i></a>
+    </div>
+
+    <div class="parentcards">
+        <div class=container mt-5>
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card text-center shadow-sm">
+                        <img src="districticon.png" class="card-img-top rounded-circle mx-auto mt-3"
+                             style="width: 200px; height: 140px;" alt="User">
+                        <div class="card-body">
+                            <h5 class="card-title">Total Districts</h5>
+                            <!-- <p class="card-text">Manage users, roles, and permissions.</p> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center shadow-sm">
+                        <img src="school icon.png" class="card-img-top rounded-circle mx-auto mt-3"
+                             style="width: 200px; height: 140px;" alt="User">
+                        <div class="card-body">
+                            <h5 class="card-title">Total School</h5>
+                            <!-- <p class="card-text">Manage users, roles, and permissions.</p> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center shadow-sm">
+                        <img src="districtadminicon.png" class="card-img-top rounded-circle mx-auto mt-3"
+                             style="width: 200px; height: 140px;" alt="User">
+                        <div class="card-body">
+                            <h5 class="card-title">District Admin</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center shadow-sm">
+                        <img src="school admin icon.png" class="card-img-top rounded-circle mx-auto mt-3"
+                             style="width: 200px; height: 140px;" alt="User">
+                        <div class="card-body">
+                            <h5 class="card-title">School Admin</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center shadow-sm">
+                        <img src="users.icon.webp" class="card-img-top rounded-circle mx-auto mt-3"
+                             style="width: 80px; height: 140px;" alt="User">
+                        <div class="card-body">
+                            <h5 class="card-title">Total Users</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+</div>
+</body>
+
+</html>

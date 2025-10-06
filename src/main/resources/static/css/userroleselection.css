@@ -1,0 +1,50 @@
+body {
+  padding-top: 90px; /* Adjust based on navbar height */
+}
+
+.role-icon {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 10px auto;
+  display: block;
+
+  transition: transform 0.2s ease-in-out;
+}
+
+
+.role-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  gap:10px;
+  width:60%;
+
+
+}
+
+.role-card:hover {
+  transform: scale(1.05);
+  background-color: #495057;
+
+}
+
+.card-role{
+    gap:20px;
+}
+
+h2 {
+
+  margin-top:5rem;
+  text-align: center;
+}
+
+footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: grey;
+  color: white;
+  text-align: center;
+}

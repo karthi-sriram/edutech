@@ -1,0 +1,163 @@
+ .navbar{
+    justify-content: center;
+    background-color: transparent;
+    box-shadow: 0 .5rem 1rem #00000026,
+} */
+ 
+body, html{
+    margin: 0;
+    padding: 0;
+    width:100%;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+ 
+.sidebar{
+    background-color: #0d6efd;
+    box-shadow: 0 .5rem 1rem #00000026;
+    height: 100vh;
+    width: 5%;
+    position: fixed;
+    align-items: center;
+ 
+    gap: 20px;
+    margin-top: 0;
+    
+ 
+}
+.sidebar i{
+    vertical-align: top;
+}
+.sidebar ul{
+    gap: 20px;
+}
+.container-fluid{
+    margin-left:0;
+    padding: 0;
+}
+ 
+.mainnavbar{
+    margin-left: 70px;
+     background-color: #0d6efd;
+    box-shadow: 0 .5rem 1rem #00000026;
+    height: 60px;
+    width:95%;
+    margin-left:5%;
+    display: flex;
+    align-items: center;
+    gap:3rem;
+    border:0;
+    font-weight:500;
+    font-color:white;
+    padding: 0 20px;
+    justify-content: space-between;
+}
+ 
+.gradient-text {
+    font-family: 'Poppins', sans-serif;
+     font-weight: 600;
+       font-size: 24px;
+     background: linear-gradient(90deg, #FF6B6B, #FFD93D, #6BCB77, #4D96FF);
+     -webkit-background-clip:text;
+     -webkit-text-fill-color:transparent;
+     background-color: text;
+   
+}
+ 
+.rounded-circle i{
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff33; /* Semi-transparent background */
+    color: white; /* Icon color */
+    text-decoration: none; /* Remove underline */
+    border-radius: 50%; /* Make it circular */
+    transition: background-color 0.3s, color 0.3s; /* Smooth transition for hover effects */
+    margin-top: 0%;
+    padding: 0;
+}
+
+
+
+
+.cards {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  background-color: dodgerblue;
+  padding: 10px;
+  height: 30vh;
+  width: 200px;
+  margin-left:5%;
+  margin-top: 40%;
+
+}
+
+.cards > div {
+  background-color: blue;
+  padding: 10px;
+  font-size: 30px;
+  text-align: center;
+}
+.parent{
+    display: flex;
+    width:95;
+    margin-left:5%;
+
+
+}
+
+.parentcards{
+    margin-left: 2rem;
+    margin-top: 3rem;
+    width:100%;
+    height: 60vh;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    padding: 10px;
+}
+
+.childcards{
+    margin-right: 2rem;
+    margin-bottom: 20px;
+    width: 80%;
+    background-color:blue;
+}
+
+.btn-outline-dark{
+    border-radius: 0.2rem;
+}
+
+.table{
+    text-align:center;
+}
+
+
+.buttonclass{
+       color: white;
+       padding: 5px;
+       border-radius: 5px;
+}
+
+.row-for-assignrole {
+       background-color: white;
+       border-radius: 1rem;
+       box-shadow: 0 0 10px rgba(0,0,0,0.1);
+       height: 60%;
+}
+
+
+#rightColumn{
+
+  align-item:center;
+  padding:5px
+}
+
+#leftColumn{
+  align-item:center;
+  padding:5px;
+
+}
+
+
